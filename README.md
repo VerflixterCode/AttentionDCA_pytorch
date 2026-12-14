@@ -1,5 +1,7 @@
 # AttentionDCA in PyTorch
 
+*This is an old project, a little polished with the help from my good friend Claude.*
+
 A small personal project that grew out of my master's thesis at EPFL: predicting which residues of a
 protein touch in 3D from sequences alone, with a Potts model whose couplings are built by a single
 attention layer.
@@ -7,7 +9,7 @@ attention layer.
 The method is not mine. It was published by [Caredda & Pagnani (2025)](https://doi.org/10.1186/s12859-025-06062-y),
 who also provide a [Julia package](https://github.com/pagnani/AttentionDCA.jl). In my thesis I used a Python
 port from my host lab as the basis for downstream analyses of protein families. This repository is a
-standalone rewrite from the equations, simply to get acquainted with the matter: four small modules and one script, trained 
+standalone rewrite from the equations, simply to get acquainted with the matter: four small modules and one script, trained
 on the response regulator alignment from my thesis, on a laptop CPU, in about half an hour.
 
 ![Predicted contacts on the structure of CheY](results/RR_50000_H128_d17_s0/contact_maps.png)
@@ -75,7 +77,7 @@ attention_dca/
     structure.py    PDB parsing, mapping a chain onto the alignment columns
     contacts.py     contact scores, evaluation, the look inside single heads, figures
 run.py              load or train, evaluate, draw every figure
-walkthrough.ipynb   the pipeline step by step, from the alignment to the contact map, with sanity checks
+att_dca.ipynb       the pipeline step by step, from the alignment to the contact map, with sanity checks
 data/               the alignment with its cached weights, two PDB structures
 results/            parameters, training history and metrics of the 3 seeds, figures of seed 0
 ```

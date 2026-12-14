@@ -1,5 +1,5 @@
 """
-attention_dca.structure — the ground truth: residue distances of a crystal structure on the MSA.
+attention_dca.structure: the ground truth, residue distances of a crystal structure on the MSA.
 
 A PDB chain does not share the alignment's numbering, so its sequence is first aligned to the
 family profile. Distances are then read through that column-to-residue map, which needs nothing
@@ -56,7 +56,7 @@ def align_to_profile(seq: str, f: np.ndarray, open_gap: float = -4.0, extend_gap
 
     Returns
     -------
-    np.ndarray — residue index aligned to each column, ``-1`` for a deletion, shape ``(L,)``.
+    np.ndarray: residue index aligned to each column, ``-1`` for a deletion, shape ``(L,)``.
     """
     L = f.shape[0]
     f_aa = f[:, :GAP] + 1e-3                                            # pseudocount, no gap state
@@ -115,7 +115,7 @@ def secondary_structure(pdb_path: str, msa: MSA, chain: str = "A") -> list[tuple
 
     Returns
     -------
-    list — ``(label, first_column, last_column)`` numbered along the sequence (``"β1"``, ``"α1"``, ...).
+    list: ``(label, first_column, last_column)`` numbered along the sequence (``"β1"``, ``"α1"``, ...).
     """
     seq, res_ids, _, _ = read_chain(pdb_path, chain)
     col_to_res = align_to_profile(seq, msa.profile())

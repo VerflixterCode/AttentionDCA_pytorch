@@ -1,13 +1,13 @@
 """
-attention_dca — a standalone PyTorch implementation of AttentionDCA for protein contact prediction.
+attention_dca: a standalone PyTorch implementation of AttentionDCA for protein contact prediction.
 
 Files, one concept each:
 
-* ``msa``       — the **``MSA``**: FASTA reading, filtering and sequence weights.
-* ``model``     — **``AttentionDCA``**: the factored-attention Potts model, its objective, the
+* ``msa``:       the **``MSA``**, FASTA reading, filtering and sequence weights.
+* ``model``:     **``AttentionDCA``**, the factored-attention Potts model, its objective, the
   training loop and I/O.
-* ``structure`` — the ground truth: PDB parsing and the mapping of a chain onto the MSA columns.
-* ``contacts``  — contact scores, PPV evaluation, the look inside single heads, and the figures.
+* ``structure``: the ground truth, PDB parsing and the mapping of a chain onto the MSA columns.
+* ``contacts``:  contact scores, PPV evaluation, the look inside single heads, and the figures.
 
 Typical usage
 -------------

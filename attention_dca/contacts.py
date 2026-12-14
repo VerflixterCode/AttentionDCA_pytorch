@@ -1,5 +1,5 @@
 """
-attention_dca.contacts — from a trained model to a predicted contact map.
+attention_dca.contacts: from a trained model to a predicted contact map.
 
 Two contact scores are available: the classical DCA score on the couplings
 (:func:`frobenius_score`) and the attention matrices read directly (:func:`attention_score`).
@@ -136,7 +136,7 @@ def far_pairs_across_interface(pairs: np.ndarray, D: np.ndarray, D_partner: np.n
 
     Returns
     -------
-    dict — ``n_far`` predictions, ``n_across`` of them on the interface, and ``background``, the
+    dict: ``n_far`` predictions, ``n_across`` of them on the interface, and ``background``, the
     fraction of all far pairs that are on the interface.
     """
     i, j = pairs.T

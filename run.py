@@ -1,5 +1,5 @@
 """
-run.py — train AttentionDCA on an alignment and evaluate its contact prediction.
+run.py: train AttentionDCA on an alignment and evaluate its contact prediction.
 
 Load-or-compute: the sequence weights are cached next to the FASTA file and the model under
 ``results/<run>/``, so running this again only redoes the evaluation and the figures. Delete a run

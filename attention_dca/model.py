@@ -1,5 +1,5 @@
 """
-attention_dca.model — the ``AttentionDCA`` model: one factored-attention layer as a Potts model.
+attention_dca.model: the ``AttentionDCA`` model, one factored-attention layer as a Potts model.
 
 Holds the parameters ``Q``, ``K``, ``V``, the pseudo-likelihood objective, the training loop, and
 per-field I/O (``params.npz`` + ``config.json`` + ``history.csv``).

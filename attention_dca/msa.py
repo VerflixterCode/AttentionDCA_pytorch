@@ -1,5 +1,5 @@
 """
-attention_dca.msa — the multiple sequence alignment as training data.
+attention_dca.msa: the multiple sequence alignment as training data.
 
 Reads a FASTA alignment into integer tokens, drops gappy and duplicate sequences, and computes
 the sequence weights that counter phylogenetic oversampling. The weights are the one expensive
